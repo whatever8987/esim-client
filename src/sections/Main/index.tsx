@@ -8,7 +8,7 @@ import { AppDownloadSection } from "@/sections/AppDownloadSection";
 
 export const Main = () => {
   return (
-    <main className="box-border caret-transparent pb-[60px] px-2 md:pb-[100px] md:px-3">
+    <main className="box-border caret-transparent pb-12 px-4 md:pb-[100px] md:px-3 space-y-12 md:space-y-16">
       <DestinationSection />
       <FeaturesSection />
       <HowItWorksSection />

@@ -12,7 +12,7 @@ export const FooterColumn = (props: FooterColumnProps) => {
     <li className="box-border caret-transparent flex basis-[0%] flex-col grow border-gray-200 py-3 border-b border-solid md:py-0 md:border-b-0">
       <button
         type="button"
-        className="text-sky-950 text-base font-semibold bg-transparent caret-transparent flex justify-between leading-6 text-left p-0 md:text-lg md:leading-[27px]"
+        className="text-white text-base font-semibold bg-transparent caret-transparent flex justify-between leading-6 text-left p-0 md:text-lg md:leading-[27px]"
       >
         {props.title}
         <img
@@ -25,7 +25,7 @@ export const FooterColumn = (props: FooterColumnProps) => {
         <ul className="text-sm box-border caret-transparent flex flex-col leading-[21px] min-h-[auto] min-w-[auto] overflow-hidden pl-0 md:min-h-0 md:min-w-0">
           {props.links.map((link, index) => (
             <li key={index} className="box-border caret-transparent mt-4">
-              <a href={link.href} className="box-border caret-transparent">
+              <a href={link.href} className="text-slate-300 hover:text-white transition-colors box-border caret-transparent">
                 {link.text}
               </a>
             </li>

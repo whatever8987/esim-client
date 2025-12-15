@@ -1,173 +1,35 @@
+import { Country } from "@/api/types/esim";
 import { DestinationCard } from "@/sections/DestinationSection/components/DestinationCard";
 
-export const DestinationGrid = () => {
+interface DestinationGridProps {
+  countries?: Country[];
+}
+
+export const DestinationGrid = ({ countries = [] }: DestinationGridProps) => {
   return (
-    <div className="box-border caret-transparent gap-x-5 flex flex-col flex-wrap justify-center gap-y-3 md:flex-row md:gap-y-5">
-      <DestinationCard
-        href="/malaysia-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/malaysia.png"
-        imageAlt="malaysiaimage"
-        countryName="Malaysia"
-      />
-      <DestinationCard
-        href="/saudi-arabia-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/saudi-arabia.png"
-        imageAlt="saudi-arabiaimage"
-        countryName="Saudi Arabia"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/singapore-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/singapore.png"
-        imageAlt="singaporeimage"
-        countryName="Singapore"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/south-korea-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/south-korea.png"
-        imageAlt="south-koreaimage"
-        countryName="South Korea"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/united-arab-emirates-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/united-arab-emirates.png"
-        imageAlt="united-arab-emiratesimage"
-        countryName="United Arab Emirates"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/vietnam-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/vietnam.png"
-        imageAlt="vietnamimage"
-        countryName="Vietnam"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/thailand-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/thailand.png"
-        imageAlt="thailandimage"
-        countryName="Thailand"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/japan-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/japan.png"
-        imageAlt="japanimage"
-        countryName="Japan"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/indonesia-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/indonesia.png"
-        imageAlt="indonesiaimage"
-        countryName="Indonesia"
-      />
-      <DestinationCard
-        href="/united-states-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/united-states.png"
-        imageAlt="united-statesimage"
-        countryName="United States"
-        hasWrapper={true}
-      />
-      <div className="items-start box-border caret-transparent flex min-h-[63px]">
-        <DestinationCard
-          href="/china-esim/"
-          imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/china.png"
-          imageAlt="chinaimage"
-          countryName="China"
-        />
-      </div>
-      <DestinationCard
-        href="/united-kingdom-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/united-kingdom.png"
-        imageAlt="united-kingdomimage"
-        countryName="United Kingdom"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/turkey-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/turkey.png"
-        imageAlt="turkeyimage"
-        countryName="Turkey"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/albania-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/albania.png"
-        imageAlt="albaniaimage"
-        countryName="Albania"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/algeria-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/algeria.png"
-        imageAlt="algeriaimage"
-        countryName="Algeria"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/andorra-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/andorra.png"
-        imageAlt="andorraimage"
-        countryName="Andorra"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/anguilla-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/anguilla.png"
-        imageAlt="anguillaimage"
-        countryName="Anguilla"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/antigua-and-barbuda-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/antigua-and-barbuda.png"
-        imageAlt="antigua-and-barbudaimage"
-        countryName="Antigua and Barbuda"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/argentina-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/argentina.png"
-        imageAlt="argentinaimage"
-        countryName="Argentina"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/armenia-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/armenia.png"
-        imageAlt="armeniaimage"
-        countryName="Armenia"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/aruba-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/aruba.png"
-        imageAlt="arubaimage"
-        countryName="Aruba"
-      />
-      <DestinationCard
-        href="/australia-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/australia.png"
-        imageAlt="australiaimage"
-        countryName="Australia"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/austria-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/austria.png"
-        imageAlt="austriaimage"
-        countryName="Austria"
-        hasWrapper={true}
-      />
-      <DestinationCard
-        href="/azerbaijan-esim/"
-        imageSrc="https://c.animaapp.com/mj5etay1hpgcov/assets/azerbaijan.png"
-        imageAlt="azerbaijanimage"
-        countryName="Azerbaijan"
-      />
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 md:gap-5 w-full">
+      {countries.length > 0 ? (
+        countries.map((country) => (
+          <DestinationCard
+            key={country.iso}
+            href={`/${country.name.toLowerCase().replace(/\s+/g, '-')}-esim/`}
+            imageSrc={country.flag}
+            imageAlt={`${country.name} flag`}
+            countryName={country.name}
+            hasWrapper={true}
+          />
+        ))
+      ) : (
+        <div className="col-span-full py-16 text-center">
+          <div className="inline-flex items-center gap-3 text-slate-500">
+            <svg className="animate-spin h-6 w-6" fill="none" viewBox="0 0 24 24">
+              <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
+              <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <span className="font-medium">Loading destinations...</span>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

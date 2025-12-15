@@ -10,23 +10,40 @@ export const DestinationCard = (props: DestinationCardProps) => {
   const content = (
     <a
       href={props.href}
-      className="relative bg-white hover:bg-gradient-to-br hover:from-brand-50 hover:to-accent-50 box-border caret-transparent gap-x-2.5 flex h-full w-full px-5 py-4 rounded-xl md:w-[260px] border border-transparent hover:border-brand-200 transition-all shadow-sm hover:shadow-md"
+      className="group relative bg-white hover:bg-gradient-to-br hover:from-brand-50 hover:to-accent-50 flex items-center gap-4 h-full w-full px-5 py-4 rounded-xl border border-slate-200 hover:border-brand-300 transition-all duration-300 shadow-sm hover:shadow-lg hover:scale-105"
     >
-      <div className="items-center box-border caret-transparent gap-x-2.5 flex min-w-max">
-        <div className="box-border caret-transparent">
-          <div className="bg-white box-border caret-transparent overflow-hidden p-px rounded-bl rounded-br rounded-tl rounded-tr">
+      {/* Flag Container */}
+      <div className="flex-shrink-0">
+        <div className="bg-slate-50 group-hover:bg-white overflow-hidden rounded-lg flex items-center justify-center w-14 h-10 shadow-sm transition-all duration-300">
+          {(props.imageSrc.startsWith('http') || props.imageSrc.startsWith('/')) ? (
             <img
               src={props.imageSrc}
               alt={props.imageAlt}
-              className="aspect-[auto_44_/_29] box-border caret-transparent h-[29px] max-w-full object-cover w-11 rounded-bl rounded-br rounded-tl rounded-tr"
+              className="h-full w-full object-cover rounded-lg"
             />
-          </div>
+          ) : (
+            <span className="text-3xl leading-none" role="img" aria-label={props.imageAlt}>
+              {props.imageSrc}
+            </span>
+          )}
         </div>
       </div>
-      <div className="box-border caret-transparent flex basis-[0%] flex-col grow justify-center gap-y-2">
-        <span className="text-[15px] font-semibold box-border caret-transparent block leading-[22px] max-w-full text-ellipsis text-nowrap overflow-hidden md:text-base md:leading-6 md:max-w-[162px]">
+
+      {/* Country Name */}
+      <div className="flex-1 min-w-0">
+        <span className="text-base font-semibold text-slate-900 group-hover:text-brand-700 transition-colors duration-300 block truncate">
           {props.countryName}
         </span>
+        <span className="text-xs text-slate-500 group-hover:text-brand-600 transition-colors duration-300">
+          eSIM Available
+        </span>
+      </div>
+
+      {/* Arrow Icon */}
+      <div className="flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <svg className="w-5 h-5 text-brand-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+        </svg>
       </div>
     </a>
   );
@@ -36,7 +53,7 @@ export const DestinationCard = (props: DestinationCardProps) => {
   }
 
   return (
-    <div className="items-start box-border caret-transparent flex min-h-[63px]">
+    <div className="flex">
       {content}
     </div>
   );

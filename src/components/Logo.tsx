@@ -1,9 +1,9 @@
-
+import { Link } from "react-router-dom";
 
 export const Logo = () => {
   return (
-    <div className="font-bold text-xl text-primary">
-      iRoamly
-    </div>
+    <Link to="/" className="text-2xl font-bold text-white hover:opacity-90 transition-opacity">
+      RoamFree
+    </Link>
   );
 };

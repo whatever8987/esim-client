@@ -11,9 +11,9 @@ export const FooterContent = () => {
       <hr className="box-border caret-transparent hidden h-0 border-zinc-200 mt-10 border-b-0 border-x-0 border-solid md:block" />
       <div className="items-center box-border caret-transparent flex flex-col-reverse mt-8 md:flex-row md:mt-3">
         <div className="text-sm items-center box-border caret-transparent gap-x-8 flex flex-wrap leading-[21px] gap-y-3 mt-8 md:mt-0">
-          <span className="box-border caret-transparent block">
-            ©2025 iRoamly.com
-          </span>
+          <p className="text-white/60 text-sm mt-4">
+            ©2025 roamfree.io
+          </p>
           <a
             href="/privacy-policy/"
             className="box-border caret-transparent block opacity-80"
@@ -52,7 +52,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/?"
-                      className="text-sky-500 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-brand-600 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       English
                     </a>
@@ -60,7 +60,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/br/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Portuguese - Português
                     </a>
@@ -68,7 +68,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/es/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Spanish - Español
                     </a>
@@ -76,7 +76,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/de/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       German - Deutsch
                     </a>
@@ -84,7 +84,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/fr/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       French - Français
                     </a>
@@ -92,7 +92,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/it/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Italian - Italiano
                     </a>
@@ -100,7 +100,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/zh-tw/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Traditional Chinese - 繁體中文
                     </a>
@@ -108,7 +108,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/jp/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Japanese - 日本語
                     </a>
@@ -116,7 +116,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/kr/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Korean - 한국어
                     </a>
@@ -124,7 +124,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/nl/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Dutch- Nederlands
                     </a>
@@ -132,7 +132,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/tr/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Turkish - Türkçe
                     </a>
@@ -140,7 +140,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/id/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Indonesian - Bahasa Indonesia
                     </a>
@@ -148,7 +148,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/in/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Hindi - हिंदी
                     </a>
@@ -156,7 +156,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/pl/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Polish - Polski
                     </a>
@@ -164,7 +164,7 @@ export const FooterContent = () => {
                   <li className="box-border caret-transparent mt-3">
                     <a
                       href="/zh-cn/?"
-                      className="text-sky-950 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
+                      className="text-slate-900 text-sm box-border caret-transparent block leading-[21px] text-left px-5"
                     >
                       Simplified Chinese - 简体中文
                     </a>
@@ -178,23 +178,23 @@ export const FooterContent = () => {
               FOLLOW US:
             </span>
             <a
-              href="https://twitter.com/iroamly"
-              className="box-border caret-transparent block"
+              href="https://twitter.com/universalesim"
+              className="box-border caret-transparent block hover:opacity-80 transition-opacity"
             >
               <img
                 src="https://c.animaapp.com/mj5etay1hpgcov/assets/x.svg"
-                alt="x"
-                className="aspect-[auto_24_/_24] box-border caret-transparent max-w-full w-6"
+                alt="X (Twitter)"
+                className="aspect-[auto_24_/_24] box-border caret-transparent max-w-full w-6 invert"
               />
             </a>
             <a
-              href="https://www.instagram.com/iroamly_esim"
-              className="box-border caret-transparent block"
+              href="https://www.instagram.com/universalesim"
+              className="box-border caret-transparent block hover:opacity-80 transition-opacity"
             >
               <img
                 src="https://c.animaapp.com/mj5etay1hpgcov/assets/image.png"
-                alt="image"
-                className="aspect-[auto_24_/_24] box-border caret-transparent max-w-full w-6"
+                alt="Instagram"
+                className="aspect-[auto_24_/_24] box-border caret-transparent max-w-full w-6 invert"
               />
             </a>
           </div>

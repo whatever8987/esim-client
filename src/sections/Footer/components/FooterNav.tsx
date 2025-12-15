@@ -22,9 +22,9 @@ export const FooterNav = () => {
         title="Partner With Us"
         iconUrl="https://c.animaapp.com/mj5etay1hpgcov/assets/icon-43.svg"
         links={[
-          { href: "https://www.iroamly.shop/", text: "Wholesale Platform" },
+          { href: "https://www.universalesim.com/", text: "Wholesale Platform" },
           {
-            href: "https://app.impact.com/campaign-campaign-info-v2/iRoamly-Travel-eSIM.brand",
+            href: "https://app.impact.com/campaign-campaign-info-v2/iRoamly-Travel-eSIM.brand", // Keeping external ID as it might be specific
             text: "Affiliate Program",
           },
           { href: "/api/", text: "API Docs" },
@@ -34,7 +34,7 @@ export const FooterNav = () => {
         title="About Us"
         iconUrl="https://c.animaapp.com/mj5etay1hpgcov/assets/icon-43.svg"
         links={[
-          { href: "/about/", text: "About iRomaly" },
+          { href: "/about/", text: "About Universal eSIM" },
           { href: "/contact/", text: "Contact Us" },
         ]}
       />

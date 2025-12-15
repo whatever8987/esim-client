@@ -8,18 +8,23 @@ import { ContactSection } from "@/pages/Support/components/ContactSection";
 
 export const SupportPage = () => {
   return (
-    <body className="relative text-sky-950 text-base not-italic normal-nums font-medium accent-auto box-border caret-transparent block h-full tracking-[normal] leading-6 list-outside list-disc pointer-events-auto text-start indent-[0px] normal-case visible border-separate font-montserrat">
-      <div className="box-border caret-transparent">
+    <div className="relative text-slate-900 bg-white text-base font-medium font-montserrat min-h-screen flex flex-col">
+      {/* Dark Header Part */}
+      <div className="bg-brand-950">
         <Header />
-        <main className="box-border caret-transparent pb-[60px] px-2 md:pb-[100px] md:px-3">
+        <div className="max-w-[1204px] mx-auto px-6 pt-32 pb-16 md:pt-40 md:pb-24">
           <SupportHero />
-          <SupportTabs />
-          <CategoriesGrid />
-          <PopularArticles />
-          <ContactSection />
-        </main>
-        <Footer />
+        </div>
       </div>
-    </body>
+
+      {/* Main Content Part */}
+      <main className="flex-grow pb-[60px] px-2 md:pb-[100px] md:px-3">
+        <SupportTabs />
+        <CategoriesGrid />
+        <PopularArticles />
+        <ContactSection />
+      </main>
+      <Footer />
+    </div>
   );
 };

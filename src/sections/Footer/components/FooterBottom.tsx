@@ -4,8 +4,8 @@ export const FooterBottom = () => {
   return (
     <div className="items-center box-border caret-transparent flex flex-col-reverse mt-8 md:flex-row md:mt-3">
       <div className="text-sm items-center box-border caret-transparent gap-x-8 flex flex-wrap leading-[21px] gap-y-3 mt-8 md:mt-0">
-        <span className="box-border caret-transparent block">
-          ©2025 iRoamly.com
+        <span className="text-white/60 text-sm">
+          ©2025 roamfree.io
         </span>
         <a
           href="/privacy-policy/"

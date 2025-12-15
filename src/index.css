@@ -88,13 +88,15 @@
 }
 
 
-
+/* Removed external font reference - using system fonts instead */
+/*
 @font-face {
   font-family: 'Montserrat';
   src: url('https://www.iroamly.com/_next/static/media/e8f2fbee2754df70-s.p.9b7a96b4.woff2') format("woff2");
   font-weight: 100 900;
   font-style: normal;
 }
+*/
 
 @layer base {
   :root {

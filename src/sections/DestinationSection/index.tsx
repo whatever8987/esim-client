@@ -1,59 +1,89 @@
-import React from "react";
+import React, { useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { SearchInput } from "@/components/SearchInput";
 import { TabNavigation } from "@/components/TabNavigation";
+import { Button } from "@/components/Button";
 import { DestinationGrid } from "@/sections/DestinationSection/components/DestinationGrid";
 import { RegionalPlansAccordion } from "@/sections/DestinationSection/components/RegionalPlansAccordion";
+import { useEsim } from "@/hooks/useEsim";
+import { Country } from "@/api/types/esim";
 
 export const DestinationSection = () => {
   const [activeTab, setActiveTab] = React.useState("Popular Countries");
   const tabs = ["Popular Countries", "Regional Plans"];
+  const { fetchPopularCountries, loading } = useEsim();
+  const [countries, setCountries] = React.useState<Country[]>([]);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const loadCountries = async () => {
+      const data = await fetchPopularCountries();
+      setCountries(data);
+    };
+    loadCountries();
+  }, [fetchPopularCountries]);
 
   return (
-    <section className="relative box-border caret-transparent min-h-0 mt-[60px] pt-14 pb-20 md:min-h-[859px] md:pb-14">
-      <img
-        src="https://c.animaapp.com/mj5etay1hpgcov/assets/icon-19.svg"
-        alt="Icon"
-        className="absolute box-border caret-transparent hidden h-full transform-none w-full z-[-1] left-2/4 top-0 md:block md:translate-x-[-50.0%]"
-      />
-      <img
-        src="https://c.animaapp.com/mj5etay1hpgcov/assets/icon-20.svg"
-        alt="Icon"
-        className="absolute box-border caret-transparent block h-full w-full z-[-1] left-0 top-0 md:hidden"
-      />
-      <div className="box-border caret-transparent max-w-none w-full mx-auto px-3 md:max-w-[1204px]">
-        <h2 className="text-[22px] font-semibold box-border caret-transparent leading-[30.25px] text-center md:text-[32px] md:leading-[44px]">
-          Where are you traveling?
-        </h2>
-        <div className="relative box-border caret-transparent flex justify-center mt-8">
+    <section className="relative mt-24 md:mt-32 px-4 md:px-6 py-16 md:py-20 bg-gradient-to-b from-slate-50 to-white">
+      {/* Background decorative elements */}
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-brand-100/30 rounded-full blur-3xl"></div>
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-accent-100/30 rounded-full blur-3xl"></div>
+
+      <div className="max-w-[1280px] mx-auto relative z-10">
+        {/* Header */}
+        <div className="text-center mb-12">
+          <h2 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+            Where are you traveling?
+          </h2>
+          <p className="text-lg text-slate-600 max-w-2xl mx-auto">
+            Choose from 150+ destinations worldwide with instant eSIM activation
+          </p>
+        </div>
+
+        {/* Search Bar */}
+        <div className="relative flex justify-center mb-12 max-w-2xl mx-auto">
           <SearchInput />
         </div>
-        <div className="items-center box-border caret-transparent flex flex-col justify-center mt-5">
+
+        {/* Tab Navigation */}
+        <div className="flex justify-center mb-10">
           <TabNavigation
             tabs={tabs}
             activeTab={activeTab}
             onTabChange={setActiveTab}
           />
-
-          {activeTab === "Popular Countries" && (
-            <div className="box-border caret-transparent w-full mt-5 md:mt-8">
-              <DestinationGrid />
-              <div className="box-border caret-transparent flex justify-center w-full mt-8">
-                <a
-                  href="/all-esim/"
-                  className="text-white bg-gradient-to-r from-brand-500 to-accent-500 hover:from-brand-600 hover:to-accent-600 box-border caret-transparent block mx-auto px-8 py-3 rounded-md shadow-lg shadow-brand-200/50 hover:shadow-xl transition-all font-semibold"
-                >
-                  View all destinations
-                </a>
-              </div>
-            </div>
-          )}
-
-          {activeTab === "Regional Plans" && (
-            <div className="box-border caret-transparent w-full mt-5 md:mt-8">
-              <RegionalPlansAccordion />
-            </div>
-          )}
         </div>
+
+        {/* Content */}
+        {activeTab === "Popular Countries" && (
+          <div className="w-full">
+            {loading ? (
+              <div className="flex flex-col items-center justify-center py-16">
+                <div className="animate-spin rounded-full h-16 w-16 border-4 border-brand-600 border-t-transparent mb-4"></div>
+                <p className="text-slate-600 font-medium">Loading destinations...</p>
+              </div>
+            ) : (
+              <>
+                <DestinationGrid countries={countries} />
+
+                <div className="flex justify-center w-full mt-16">
+                  <Button
+                    variant="primary"
+                    onClick={() => navigate('/all-esim')}
+                  >
+                    View all destinations
+                  </Button>
+                </div>
+              </>
+            )}
+          </div>
+        )}
+
+        {activeTab === "Regional Plans" && (
+          <div className="w-full">
+            <RegionalPlansAccordion />
+          </div>
+        )}
       </div>
     </section>
   );

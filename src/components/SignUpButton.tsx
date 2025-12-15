@@ -1,9 +1,9 @@
-
+import { Link } from "react-router-dom";
 
 export const SignUpButton = () => {
   return (
-    <button className="bg-primary text-white px-4 py-2 rounded-lg font-medium hover:bg-primary/90 transition-colors">
+    <Link to="/register" className="bg-transparent border-2 border-white text-white px-5 py-2.5 rounded-full font-semibold hover:bg-white/10 transition-all text-sm">
       Sign Up
-    </button>
+    </Link>
   );
 };

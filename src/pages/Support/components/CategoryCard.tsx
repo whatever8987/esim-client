@@ -24,7 +24,7 @@ export const CategoryCard = (props: CategoryCardProps) => {
       <p className="text-slate-600 text-sm box-border caret-transparent leading-5 mb-3">
         {props.description}
       </p>
-      <span className="text-sky-500 text-sm font-medium box-border caret-transparent leading-5">
+      <span className="text-brand-600 text-sm font-medium box-border caret-transparent leading-5">
         {props.articleCount} articles
       </span>
     </a>

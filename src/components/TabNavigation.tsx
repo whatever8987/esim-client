@@ -1,5 +1,3 @@
-
-
 export const TabNavigation = ({ tabs, activeTab, onTabChange }: any) => {
   return (
     <div className="flex gap-4 overflow-x-auto pb-4">
@@ -7,9 +5,9 @@ export const TabNavigation = ({ tabs, activeTab, onTabChange }: any) => {
         <button
           key={tab}
           onClick={() => onTabChange(tab)}
-          className={`px-6 py-2 rounded-full whitespace-nowrap transition-colors ${activeTab === tab
-              ? "bg-primary text-white font-bold shadow-md"
-              : "bg-white text-gray-600 hover:bg-gray-50 border border-gray-200"
+          className={`px-8 py-3 rounded-xl whitespace-nowrap font-semibold transition-all duration-300 ${activeTab === tab
+              ? "bg-gradient-to-r from-brand-600 to-brand-700 text-white shadow-lg hover:shadow-xl hover:scale-105"
+              : "bg-white text-gray-600 hover:bg-gray-50 border border-gray-200 hover:scale-105"
             }`}
         >
           {tab}
